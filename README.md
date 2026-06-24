@@ -1,59 +1,93 @@
-# 🌐 Animated Portfolio Website
+# 🚀 Noor Alam Mansoor Portfolio
 
-A sleek, responsive, and fully customizable **animated portfolio website** built using **React.js** and **Tailwind CSS**. This project gained **85K+ views** on [YouTube]([https://youtube.com/your-video-link](https://youtu.be/ypSc8HEurGQ?si=yI3GJCye3sAKoemW)) – loved by developers and students for its modern design and clean code.
+A modern and responsive personal portfolio website built with **React.js** and **Tailwind CSS** to showcase my skills, projects, education, and professional journey as a Frontend and Full-Stack Developer.
 
-## 🚀 Live Demo
+## 📌 Features
 
-🔗 [View Portfolio Live](https://tarunkaushik.vercel.app/)
+* Responsive design for all devices
+* Modern and interactive UI
+* Smooth scrolling navigation
+* Skills showcase section
+* Education timeline
+* Project showcase
+* Contact form integration using EmailJS
+* Social media links
+* Professional developer portfolio layout
 
-## 🛠️ Tech Stack
+## 🛠️ Technologies Used
 
-- ⚛️ React.js
-- 🎨 Tailwind CSS
-- 💾 Vercel(for deployment)
+### Frontend
 
-## 📁 Features
+* React.js
+* JavaScript (ES6+)
+* Tailwind CSS
+* React Icons
 
-- Responsive design for all screen sizes 📱💻
-- Smooth scroll and animation effects ✨
-- Clean and modular React components 🧩
-- Easy to customize with Tailwind utility classes 🎯
-- Professional sections: About, Skills, Projects, Contact, etc. 👨‍💻
+### Tools & Platforms
 
+* Git
+* GitHub
+* VS Code
+* Vercel / Netlify
+* EmailJS
 
-## 🧑‍💻 How to Use
+## 📂 Project Structure
 
-### 1. Clone the Repo
+```text
+src/
+├── assets/
+├── components/
+│   ├── About/
+│   ├── Contact/
+│   ├── Education/
+│   ├── Footer/
+│   ├── Navbar/
+│   ├── Skills/
+│   └── Work/
+├── constants.js
+├── App.jsx
+└── main.jsx
+```
+
+## 🎯 Sections Included
+
+* Hero Section
+* About Me
+* Skills
+* Education
+* Projects
+* Contact
+* Footer
+
+## 🚀 Getting Started
+
+### Clone the Repository
 
 ```bash
-git clone [https://github.com/codingmastr/Tarun-s-Portfolio.git]
-cd your-repo-name
-````
+git clone https://github.com/DeveloperNoor/Portfolio.git
+```
 
-### 2. Install Dependencies
+### Navigate to Project Folder
+
+```bash
+cd Portfolio
+```
+
+### Install Dependencies
 
 ```bash
 npm install
 ```
 
-### 3. Run the App
+### Run Development Server
 
 ```bash
-npm start
+npm run dev
 ```
 
-### 4. Build for Production
+### Build for Production
 
 ```bash
 npm run build
 ```
 
-## 📹 YouTube Tutorial
-
-Watch the full build on YouTube:
-📺 [React Portfolio Website - 85K+ Views](https://youtu.be/ypSc8HEurGQ?si=winjJhc9qzNrCqLD)
-
-## 🌟 Credits
-
-This project was created with ❤️ by [Tarun Kaushik](https://tarunkaushik.vercel.app/).
-If you like it, feel free to ⭐ this repository and share!
