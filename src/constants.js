@@ -164,6 +164,8 @@ export const SkillsInfo = [
       image: portfolio,
       tags: ["React JS", "HTML", "CSS", "JavaScript"],
       github: "https://github.com/DeveloperNoor/Portfolio.git",
+      webapp:"https://portfolio-eta-six-65.vercel.app/",
+      
       
     },
     {
