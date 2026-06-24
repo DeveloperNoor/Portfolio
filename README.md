@@ -2,6 +2,9 @@
 
 A modern and responsive personal portfolio website built with **React.js** and **Tailwind CSS** to showcase my skills, projects, education, and professional journey as a Frontend and Full-Stack Developer.
 
+🌐 Live Demo
+portfolio-eta-six-65.vercel.app
+
 ## 📌 Features
 
 * Responsive design for all devices
